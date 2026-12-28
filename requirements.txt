@@ -1,0 +1,10 @@
+# Packages the two scripts import. Versions are not pinned.
+yfinance
+requests
+numpy
+pandas
+matplotlib
+scipy
+statsmodels
+scikit-learn
+openpyxl

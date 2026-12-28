@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-12-22T12:10:36Z",
+  "source": "Yahoo Finance via yfinance; FRED for DTB3",
+  "download_start": "2020-06-01",
+  "download_end_exclusive": "2026-12-01",
+  "study_start": "2021-01-01",
+  "study_end": "2026-11-30",
+  "first_trading_day": "2021-01-04",
+  "last_trading_day": "2026-11-30",
+  "trading_days_in_study": 1484,
+  "portfolio_a": {
+    "MSFT": "Microsoft (Information technology)",
+    "JPM": "JPMorgan Chase (Financials)",
+    "JNJ": "Johnson & Johnson (Health care)",
+    "PG": "Procter & Gamble (Consumer staples)",
+    "XOM": "Exxon Mobil (Energy)",
+    "CAT": "Caterpillar (Industrials)",
+    "AMZN": "Amazon (Consumer discretionary)",
+    "NEE": "NextEra Energy (Utilities)",
+    "VZ": "Verizon Communications (Communication services)",
+    "LIN": "Linde (Materials)"
+  },
+  "portfolio_b": {
+    "NVDA": "NVIDIA",
+    "AAPL": "Apple",
+    "AVGO": "Broadcom",
+    "AMD": "Advanced Micro Devices",
+    "INTC": "Intel",
+    "ORCL": "Oracle",
+    "CRM": "Salesforce",
+    "ADBE": "Adobe",
+    "TSM": "Taiwan Semiconductor Manufacturing Company (US-listed)",
+    "ASML": "ASML Holding (US-listed)"
+  },
+  "market_series": {
+    "^SP500TR": "S&P 500 Total Return index (main benchmark)",
+    "SPY": "S&P 500 ETF (cross-check for the benchmark)",
+    "RSP": "S&P 500 equal-weight ETF (robustness check)",
+    "^GSPC": "S&P 500 price index (reference only)",
+    "^VIX": "VIX volatility index",
+    "^TNX": "US 10-year Treasury yield (percent)",
+    "^IRX": "US 13-week Treasury bill yield (percent, backup risk-free rate)",
+    "CL=F": "WTI crude oil front-month future",
+    "BZ=F": "Brent crude oil front-month future"
+  },
+  "event_dates": {
+    "Russia-Ukraine invasion": "2022-02-24",
+    "Israel-Hamas war": "2023-10-09",
+    "US Liberation Day tariffs": "2025-04-03",
+    "Strait of Hormuz crisis": "2026-03-02"
+  },
+  "risk_free_source": "Yahoo ^IRX (backup). FRED could not be reached.",
+  "warnings": [],
+  "packages": {
+    "python": "3.13.18",
+    "yfinance": "1.9.0",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  },
+  "files": {
+    "stocks_adj_close.csv": {
+      "rows": 1634,
+      "columns": 20,
+      "sha256": "e2a5b9696b07102a8b22cd3415b58c7e24550843d308bad5b1ab0e501f325686"
+    },
+    "stocks_close.csv": {
+      "rows": 1634,
+      "columns": 20,
+      "sha256": "f5ecce6505ee769635119f74e32a389bbda0a7fab7d36acf5e57bfd3e9dd48c1"
+    },
+    "stocks_volume.csv": {
+      "rows": 1634,
+      "columns": 20,
+      "sha256": "2f96ff50798b8479f4cd8d2de83ef14b967fcf01b6aad75365088234c7b66677"
+    },
+    "market_adj_close.csv": {
+      "rows": 1640,
+      "columns": 9,
+      "sha256": "ed8a3adcc1a9589721fda625380e3284b110e45feb995eda5b78e205bfc73bff"
+    },
+    "market_close.csv": {
+      "rows": 1640,
+      "columns": 9,
+      "sha256": "4d617944635bbccd0279c31c7788dd6d9e70dd0c52828c3579ce0327140bdbd3"
+    },
+    "ticker_summary.csv": {
+      "rows": 20,
+      "columns": 6,
+      "sha256": "32121e3c690f59bed1c7a47f62080edcebe13b3e70b16cfd8180b164c04fcbd6"
+    }
+  }
+}
